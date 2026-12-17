@@ -38,4 +38,4 @@ Students trade through group chats and marketplaces full of strangers, and payin
 - **Tested.** 724 pgTAP database tests and 82 Deno backend tests.
 
 ## My role
-Designed, built and shipped by Mohammad Abu Shariha: product, mobile app, database and backend, payments, moderation and store releases. Source is private; happy to walk through it in an interview.
+I designed, built and shipped it: product, mobile app, database and backend, payments, moderation and store releases. Source is private; happy to walk through it in an interview.
