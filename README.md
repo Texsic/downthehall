@@ -9,8 +9,8 @@
 [downthehall.app](https://downthehall.app) | [App Store](https://apps.apple.com/us/app/downthehall-campus-market/id6792378169) | [Google Play](https://play.google.com/store/apps/details?id=com.texsic.dormdeal)
 
 <p align="center">
-  <img src="images/browse.png" alt="Browse tab with search, a For you row, trending listings and category filters" width="220">
-  <img src="images/draft-from-photo.png" alt="Sell screen with the Draft from photo button filling in title and description" width="220">
+  <img src="images/browse.png" alt="Browse tab with search, a For you row and trending listings" width="220">
+  <img src="images/draft-from-photo.png" alt="Sell screen with the Draft from photo button filling in the title" width="220">
   <img src="images/post-details.png" alt="Post form with category, price, condition, trade toggle and pickup location" width="220">
 </p>
 
